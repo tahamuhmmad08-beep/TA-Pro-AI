@@ -1,0 +1,6 @@
+{
+  "name": "TA Pro AI",
+  "description": "TA Pro AI — Your Intelligent AI Assistant by Muhammad Taha Ansari for chat, graphic designing, MDCAT preparation, coding, and document analysis.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
